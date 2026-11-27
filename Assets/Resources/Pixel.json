@@ -1,108 +1,63 @@
 {
   "imagesInformation": [
     {
-      "imageName": "CSM",
+      "imageName": "circus",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Cyberpunk",
+      "imageName": "eva",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Death Notre",
+      "imageName": "gurrenlagann",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Frieren",
+      "imageName": "jojo",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Gloutons&Dragons",
+      "imageName": "kaoru",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Houseki no Kuni",
+      "imageName": "madeinabyss",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Jojo's Bizarre adventure",
+      "imageName": "oguri",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Kaguya-sama",
+      "imageName": "oshi no ko",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Kindergarten WARS",
+      "imageName": "paprika",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Konosuba",
+      "imageName": "steins",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "Miss Kobayashi's Dragon Maid",
+      "imageName": "stone",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     },
     {
-      "imageName": "She wasn't a Guy",
+      "imageName": "vinland",
       "description": "",
-      "start_x": 0,
-      "start_y": 0,
-      "pixelSize": 80
-    },
-    {
-      "imageName": "Steins;Gate",
-      "description": "",
-      "start_x": 0,
-      "start_y": 0,
-      "pixelSize": 80
-    },
-    {
-      "imageName": "The Promised Neverland",
-      "description": "",
-      "start_x": 0,
-      "start_y": 0,
-      "pixelSize": 80
-    },
-    {
-      "imageName": "Vinland Saga",
-      "description": "",
-      "start_x": 0,
-      "start_y": 0,
       "pixelSize": 80
     }
   ]

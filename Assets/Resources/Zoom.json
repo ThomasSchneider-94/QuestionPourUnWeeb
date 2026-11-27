@@ -1,109 +1,76 @@
 {
   "imagesInformation": [
     {
-      "imageName": "Act-Age",
+      "imageName": "bubble",
       "description": "",
-      "start_x": -0.241666667,
-      "start_y": 0.722411832,
-      "pixelSize": 100
+      "start_x": -0.530208333,
+      "start_y": 0.431481481
     },
     {
-      "imageName": "All",
+      "imageName": "dorohedoro",
       "description": "",
-      "start_x": 0.418945313,
-      "start_y": 0.440443213,
-      "pixelSize": 100
+      "start_x": -0.021604938,
+      "start_y": 0.042487954
     },
     {
-      "imageName": "Dandadan",
+      "imageName": "hibikeeuphonium",
       "description": "",
-      "start_x": -0.418816388,
-      "start_y": 0.555664063,
-      "pixelSize": 100
+      "start_x": -0.326363636,
+      "start_y": -0.121621622
     },
     {
-      "imageName": "Gachiakuta",
+      "imageName": "hxh",
       "description": "",
-      "start_x": 0.282410652,
-      "start_y": 0.293945313,
-      "pixelSize": 100
+      "start_x": 0.310734463,
+      "start_y": 0.308695652
     },
     {
-      "imageName": "Gurren Lagan",
+      "imageName": "kaguya",
       "description": "",
-      "start_x": -0.141630901,
-      "start_y": 0.366,
-      "pixelSize": 100
+      "start_x": 0.946666667,
+      "start_y": -0.012139605
     },
     {
-      "imageName": "Magi",
+      "imageName": "mob",
       "description": "",
-      "start_x": -0.151041667,
-      "start_y": 0.4765625,
-      "pixelSize": 100
+      "start_x": -0.260851927,
+      "start_y": -0.1359375
     },
     {
-      "imageName": "MDUD",
+      "imageName": "mononoke",
       "description": "",
-      "start_x": -0.017142857,
-      "start_y": 0.194285714,
-      "pixelSize": 100
+      "start_x": 0.572055596,
+      "start_y": 0.427795874
     },
     {
-      "imageName": "Monster",
+      "imageName": "orb",
       "description": "",
-      "start_x": 0.013671875,
-      "start_y": 0.077348066,
-      "pixelSize": 100
+      "start_x": 0.000976563,
+      "start_y": 0.431944444
     },
     {
-      "imageName": "ORV",
+      "imageName": "rankingofking",
       "description": "",
-      "start_x": 0.021221865,
-      "start_y": -0.077209302,
-      "pixelSize": 100
+      "start_x": 0.031049251,
+      "start_y": -0.742504409
     },
     {
-      "imageName": "Oshi no Ko",
+      "imageName": "rezero",
       "description": "",
-      "start_x": 0.249114522,
-      "start_y": -0.281067556,
-      "pixelSize": 100
+      "start_x": -0.060416667,
+      "start_y": 0.240972734
     },
     {
-      "imageName": "Promare",
+      "imageName": "violet",
       "description": "",
-      "start_x": 0.041916168,
-      "start_y": 0.198,
-      "pixelSize": 100
+      "start_x": 0.036666667,
+      "start_y": -0.6
     },
     {
-      "imageName": "Sakamoto DAYS",
+      "imageName": "yofukashi",
       "description": "",
-      "start_x": 0.099497487,
-      "start_y": 0.476878613,
-      "pixelSize": 100
-    },
-    {
-      "imageName": "The Devil Is a Part-Timer",
-      "description": "",
-      "start_x": 0.322916667,
-      "start_y": 0.318885449,
-      "pixelSize": 100
-    },
-    {
-      "imageName": "Time Shadow",
-      "description": "",
-      "start_x": -0.465,
-      "start_y": 0.276666667,
-      "pixelSize": 100
-    },
-    {
-      "imageName": "Wakfu",
-      "description": "",
-      "start_x": 0.05931612,
-      "start_y": 0.469726563,
-      "pixelSize": 100
+      "start_x": -0.061458333,
+      "start_y": 0.538888889
     }
   ]
 }

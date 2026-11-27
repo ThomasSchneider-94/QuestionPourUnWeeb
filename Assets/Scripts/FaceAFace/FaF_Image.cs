@@ -7,6 +7,33 @@ using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
+public struct ImageInfo
+{
+    public String name;
+    public String description;
+    public Sprite sprite;
+    public Vector2 startPoint;
+    public int pixelSize;
+
+    public String toString() { return "name:" + name + " start: " + startPoint + " pixelSize: " + pixelSize; }
+}
+
+// For opening the json
+[Serializable]
+public class ImageInformation
+{
+    public string imageName;
+    public string description;
+    public float start_x;
+    public float start_y;
+    public int pixelSize;
+}
+[Serializable]
+public class ImagesInformation
+{
+    public ImageInformation[] imagesInformation;
+}
+
 public class FaF_Image : FaceAFace
 {
     [Header("---------- Face à Face - Image ---------")]
@@ -29,36 +56,13 @@ public class FaF_Image : FaceAFace
     [SerializeField] private string file;
 
     // List of images informations
-    public struct ImageInfo
-    {
-        public String name;
-        public String description;
-        public Sprite sprite;
-        public Vector2 startPoint;
-        public int pixelSize;
-
-        public String toString() { return "name:" + name + " start: " + startPoint + " pixelSize: " + pixelSize; }
-    }
     private List<ImageInfo> images;
     protected ImageInfo currentImage;
 
     // Time gestion
     protected float globalTime;
 
-    // For opening the json
-    [Serializable]  public class ImageInformation { 
-        public string imageName; 
-        public string description; 
-        public float start_x;
-        public float start_y;
-        public int pixelSize;
-    }
-    [Serializable] public class ImagesInformation { 
-        public ImageInformation[] imagesInformation; 
-    }
-
-
-#region Enable / Disable
+    #region Enable / Disable
     public override void OnEnable()
     {
         base.OnEnable();
@@ -84,7 +88,7 @@ public class FaF_Image : FaceAFace
     }
     #endregion Enable / Disable
 
-#region Initialize
+    #region Initialize
     public override void Start()
     {
         returnMenuButton.gameObject.SetActive(false);
@@ -176,7 +180,7 @@ public class FaF_Image : FaceAFace
         StartCoroutine(Modification());
     }
 
-#region Coroutines
+    #region Coroutines
     public virtual IEnumerator Modification() {
         while (globalTime < gameDuration)
         {
@@ -236,5 +240,5 @@ public class FaF_Image : FaceAFace
         }
     }
 
-    public void returnToMenu() { SceneManager.LoadScene("Title Screen"); }
+    public static void ReturnToMenu() { SceneManager.LoadScene("Title Screen"); }
 }

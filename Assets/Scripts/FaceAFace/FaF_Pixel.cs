@@ -30,8 +30,6 @@ public class FaF_Pixel : FaF_Image
     }
     #endregion Initialize
 
-
-
     public override IEnumerator Modification()
     {
         while (globalTime < gameDuration)

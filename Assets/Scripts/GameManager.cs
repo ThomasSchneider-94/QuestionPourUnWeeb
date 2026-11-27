@@ -24,6 +24,7 @@ public class GameManager : MonoBehaviour
         Classic = 1,
         Zoom = 2,
         Pixel = 3,
+        Video = 4,
     }
     #endregion Jeux
     [Header("Jeux")]
@@ -81,6 +82,7 @@ public class GameManager : MonoBehaviour
                 case FaceAFace.Classic: SceneManager.LoadScene("FaceAFace"); break;
                 case FaceAFace.Zoom: SceneManager.LoadScene("FaF - Zoom"); break;
                 case FaceAFace.Pixel: SceneManager.LoadScene("FaF - Pixel"); break;
+                case FaceAFace.Video: SceneManager.LoadScene("FaF - Video"); break;
             }
         }
         if (currentGame == 4) { SceneManager.LoadScene("EndPanel"); }

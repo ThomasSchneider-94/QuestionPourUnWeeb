@@ -64,7 +64,7 @@ public class FaF_Zoom : FaF_Image
     }
     #endregion Initialize
 
-#region Coroutines    
+    #region Coroutines    
     public override IEnumerator Modification()
     {
         // First place, dezoom from startPoint to middlePoint
@@ -88,5 +88,5 @@ public class FaF_Zoom : FaF_Image
     { 
         captureCamera.transform.localPosition = viewPoint;
     }
-#endregion Coroutines
+    #endregion Coroutines
 }

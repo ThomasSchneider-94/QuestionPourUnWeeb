@@ -8,7 +8,7 @@ public abstract class MiniGame : MonoBehaviour
     [SerializeField] protected float gameDuration = 40f;
     [SerializeField] private InputActionReference resetGameAction;
 
-#region Enable/Disable
+    #region Enable/Disable
     public virtual void OnEnable()
     {
         resetGameAction.action.started += resetGame;
@@ -23,7 +23,7 @@ public abstract class MiniGame : MonoBehaviour
     // Manage the possible actions
     public virtual void enableActions() { resetGameAction.action.Enable(); }
     public virtual void disableActions() { resetGameAction.action.Disable(); }
-#endregion Enable/Disable
+    #endregion Enable/Disable
 
     // Reset Game
     public abstract void resetGame();

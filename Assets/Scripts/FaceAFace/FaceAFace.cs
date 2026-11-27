@@ -21,7 +21,7 @@ public class FaceAFace : MiniGame
 
     [Header("Point Objects")]
     [SerializeField] private List<PointObject> points = new List<PointObject>();
-    [SerializeField] private List<float> pointTimeFraction = new List<float>() { 0.375f, 0.25f, 0.25f, 0.125f };
+    [SerializeField] protected List<float> pointTimeFraction = new List<float>() { 0.375f, 0.25f, 0.25f, 0.125f };
     protected List<int> pointToPlayer; // -1 -> Left; 1 -> Right
 
     [Header("Next")]
@@ -35,13 +35,13 @@ public class FaceAFace : MiniGame
     [SerializeField] private float maxTransparency = 0.6f;
 
     // Bools
-    private bool chooseState;
+    protected bool chooseState;
     protected bool answerState;    
 
     protected int currentPoint;
     private float pointTime;
 
-#region Enable/Disable
+    #region Enable/Disable
     public override void OnEnable()
     {
         base.OnEnable();
@@ -83,7 +83,7 @@ public class FaceAFace : MiniGame
         answerAction.action.Disable();
 
     }
-#endregion Enable/Disable
+    #endregion Enable/Disable
 
     // Prepare the variables for the game
     public virtual void Start()
@@ -193,6 +193,7 @@ public class FaceAFace : MiniGame
     public IEnumerator DecreasePointTimer()
     {
         float pointDuration = gameDuration * pointTimeFraction[currentPoint];
+        Debug.Log("Point Duration: " + pointDuration);
 
         while (pointTime < pointDuration)
         {

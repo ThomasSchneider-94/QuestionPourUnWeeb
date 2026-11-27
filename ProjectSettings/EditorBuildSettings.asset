@@ -20,4 +20,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/FaceAFace/FaF - Pixel.unity
     guid: a64dae7935391e040bfb48b0d0c2ea51
+  - enabled: 1
+    path: Assets/Scenes/FaceAFace/FaF - Video.unity
+    guid: 5750a8629dc18db4f8eed578e90e7719
   m_configObjects: {}
